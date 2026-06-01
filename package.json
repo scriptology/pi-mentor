@@ -1,0 +1,30 @@
+{
+  "name": "pi-mentor",
+  "version": "0.1.0",
+  "description": "AI-Driven Grammar Mentor extension for pi.dev",
+  "keywords": [
+    "pi-package",
+    "grammar",
+    "language-learning",
+    "mentor"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ],
+    "prompts": [
+      "./prompts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
